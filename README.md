@@ -4,7 +4,7 @@
 
 Economista, ingeniero en tecnologías de la información y docente universitario. Trabajo en inteligencia artificial y analítica de datos: desarrollo agentes de IA y sistemas RAG, y aplico ciencia de datos a problemas económicos y educativos.
 
-Soy profesor en la Universidad Central del Ecuador y en FLACSO Ecuador, donde coordino la Especialización en Inteligencia Artificial y Analítica de Datos para Ciencias Sociales. Como candidato doctoral en Economía del Desarrollo (FLACSO), investigo la evolución de la cooperación con teoría de juegos y dinámica evolutiva. Antes fui asesor macroeconómico en el Banco Central del Ecuador (2011–2019) y director de herramientas de contratación pública en SERCOP.
+Soy profesor en la Universidad Central del Ecuador y en FLACSO Ecuador, donde diseñé y puse en marcha la Especialización en Inteligencia Artificial y Analítica de Datos para Ciencias Sociales. Como candidato doctoral en Economía del Desarrollo (FLACSO), investigo la evolución de la cooperación con teoría de juegos y dinámica evolutiva. Antes fui asesor macroeconómico en el Banco Central del Ecuador (2011–2019) y director de herramientas de contratación pública en SERCOP.
 
 #### En qué trabajo
 
